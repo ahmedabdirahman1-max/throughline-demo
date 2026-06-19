@@ -1,6 +1,6 @@
 /* Throughline offline service worker */
 var CACHE = 'throughline-v1';
-var PRECACHE = ["./","./index.html","./manifest.json","./app-icon.png","./favicon.ico","./_expo/static/js/web/AppEntry-5f852849c5b76c1f11e684c64c08a47c.js"];
+var PRECACHE = ["./","./index.html","./manifest.json","./app-icon.png","./favicon.ico","./_expo/static/js/web/AppEntry-bdefe740eeec7e42adf4f300f4b7a0b4.js"];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(

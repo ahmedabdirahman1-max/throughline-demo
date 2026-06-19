@@ -1,7 +1,7 @@
 {
   "name": "Throughline",
   "short_name": "Throughline",
-  "description": "Therapy that doesn’t stop when the session ends.",
+  "description": "Mental health care in your language — covered by your plan.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
